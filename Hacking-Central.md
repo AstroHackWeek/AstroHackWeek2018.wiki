@@ -1,0 +1,27 @@
+Your one stop shop for all your hacking needs.
+
+## Getting Started
+
+* Who are you going to hack with? Here's [the list of your fellow hackers](Participants)
+* What are you going to work on?
+  * Here's [the list of hack ideas](https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit?usp=sharing)
+  * Here's [the list of community hack ideas for Wednesday afternoon](https://docs.google.com/document/d/1aJR1zyrKcM77v-5JyWiP29RF4ESwVUJPwx1ih31abfM/edit?usp=sharing)
+* New to hacking? [Read this](The-Hacker's-Guide-to-Hacking)
+
+## Schedule
+
+* Hacking begins every day after lunch at **1:30pm**. Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
+
+* Regroup at **5:30pm** for the day's **wrap-up**: volunteer to present what you've built, if you want, 1 minute each. Your products will need URLs: your notes on the google docs will enable this, at minimum.
+
+* Do not be afraid to hack long into the night: it's expensive to travel to Leiden, so make sure you get your money's worth. This isn't required, of course, and participants who want to hack into the evening will need to find their own venues.
+
+* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard, though a few will be planned ahead of time. Let Daniela know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
+
+* In the final wrap-up on Friday, *everyone presents*. This means you will need to create one slide in a [shared Google Slides presentation](https://docs.google.com/presentation/d/1PlTD-PdpWMctBMnmXrf4GUQjuVZgGCPa8ShUFCTkI2Y/edit?usp=sharing) summarizing what you've accomplished and/or learned during the week. Note that Friday's wrap-up is a **celebration** :-)
+
+## Resources
+
+* We'll keep track of all projects in the **[Astro Hack Week 2017 google drive folder](https://drive.google.com/drive/folders/13niqfnc_sCSHDEwLcGddLONLCgLoq4Nf?usp=sharing)**. Play around. Each hack should get its own doc: as your hack gets going, make a doc and log your progress. **Be sure to add a link to your doc in the [hack ideas document](https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit?usp=sharing)!
+
+* Add more resources here.
