@@ -22,6 +22,6 @@ Your one stop shop for all your hacking needs.
 
 ## Resources
 
-* We'll keep track of all projects in the **[Astro Hack Week 2017 google drive folder](https://drive.google.com/drive/folders/13niqfnc_sCSHDEwLcGddLONLCgLoq4Nf?usp=sharing)**. Play around. Each hack should get its own doc: as your hack gets going, make a doc and log your progress. **Be sure to add a link to your doc in the [hack ideas document](https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit?usp=sharing)!
+* We'll keep track of all projects in the **[Astro Hack Week 2018 google drive folder](https://drive.google.com/drive/folders/13niqfnc_sCSHDEwLcGddLONLCgLoq4Nf?usp=sharing)**. Play around. Each hack should get its own doc: as your hack gets going, make a doc and log your progress. **Be sure to add a link to your doc in the [hack ideas document](https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit?usp=sharing)!
 
 * Add more resources here.
