@@ -20,7 +20,7 @@ This wiki is set up for all participants to use, read and edit. All you need is 
 If you are registered for the hack week, please take a minute to do the following:
 
 - Add your name to the [Participants List](https://github.com/AstroHackWeek/AstroHackWeek2018/wiki/Participants) page here on the wiki
-- Have an idea for a project to collaborate on? Add your ideas to the hack ideas documents in [this folder](https://drive.google.com/drive/folders/0B6aEB_vh6UB8c2wtN3VHOFdwVzQ?usp=sharing).
+- Have an idea for a project to collaborate on? Add your ideas to the hack ideas documents in [this google doc]( https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit).
 - New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Hacking-Central)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Breakouts) page
 - Interested in Seattle night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Evening-Outing-Ideas) page
