@@ -22,8 +22,8 @@ If you are registered for the hack week, please take a minute to do the followin
 - Add your name to the [Participants List](https://github.com/AstroHackWeek/AstroHackWeek2018/wiki/Participants) page here on the wiki
 - Have an idea for a project to collaborate on? Add your ideas to the hack ideas documents in [this google doc]( https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit).
 - New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Hacking-Central)
-- Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Breakouts) page
-- Interested in Seattle night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Evening-Outing-Ideas) page
+- Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2018/wiki/Breakouts) page
+- Interested in Leiden night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2018/wiki/Evening-Outing-Ideas) page
 - Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
 - Check your email for an invitation to the Astro Hack Week Slack and see what people are talking about
 
