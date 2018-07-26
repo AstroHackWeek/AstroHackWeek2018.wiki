@@ -21,4 +21,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Daisy Mak (Imperial College London) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/starrywheat)
 * [Pearse Murphy](https://www.tcd.ie/Physics/research/themes/astrophysics/members/murphy/) (Trinity College Dublin) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/murphp30) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/pearse_cm)
 * Yusra AlSayyad (Princeton University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/yalsayyad/)
-* Rodrigo Carrasco Davis (Rodrigo Carrasco) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/electrodrigo)
+* Rodrigo Carrasco Davis (Universidad de Chile) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/electrodrigo)
