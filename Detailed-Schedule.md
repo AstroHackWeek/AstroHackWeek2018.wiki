@@ -64,4 +64,4 @@ Doors open daily at **9:00am** sharp. Coffee and cookies will be available each 
 * 12:30 - 13:45	Lunch
 * 13:45 - 15:00	Open hacking
 * 15:00 - 15:30	Coffee
-* 15:30 - 16:00	Final show-and-tell of results
+* 15:30 - 17:00	Final show-and-tell of results
