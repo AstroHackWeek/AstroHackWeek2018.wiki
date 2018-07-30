@@ -2,7 +2,7 @@
 
 Here are more details about the schedule for Astro Hack Week. Please be aware that some details might still evolve until the start of the workshop.
 
-Doors open daily at **9:00am** sharp. Coffee and cookies will be available each day, and lunch will be provided by the university canteen. An evening reception with drinks and light snacks will be held on Monday evening, and we will have an (un)conference dinner on Thursday. Any snacks and meals not mentioned are on your own.
+Doors open daily at **9:00am** sharp. Coffee and cookies will be available each day, and lunch will be provided by the university canteen. An evening reception with drinks and light snacks will be held on Monday evening, and we will have an (un)conference dinner on Wednesday. Any snacks and meals not mentioned are on your own.
 
 ## Sunday Aug 5 (optional)
 * **7:00pm** for anybody already in town: informal gathering at the [Hotel Bar](https://www.hotelleiden.nl/en/restaurant/bar-brasserie/) at [Van der Valk Hotel Leiden](https://www.hotelleiden.nl/en/).
