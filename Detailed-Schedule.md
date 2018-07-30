@@ -50,11 +50,10 @@ Doors open daily at **9:00am** sharp. Coffee and cookies will be available each 
 * 10:30 - 11:00	Coffee break
 * 11:00 - 12:15	Tutorial: Machine Learning Applications to Stats Problems 2
 * 12:30 - 13:00	Bus to IBM
-* 13:00 - 14:00 Lunch + Intro to IBM AI for Education 
-* 14:00 - 14:15 Hack pitches / call for help
-* 14:00 - 17:45 Community hack day: projects that are specifically related to improving the astronomy community as a whole
-* 14:15 - 14:45	Breakout I (in parallel)
-* 17:00 - 17:30	Breakout II (in parallel)
+* 13:00 - 13:45 Lunch
+* 13:45 - 14:45 IBM Intro to AI  
+* 14:45 - 15:00 Hack pitches / call for help
+* 15:00 - 17:45 Community hack day: projects that are specifically related to improving the astronomy community as a whole
 * 17:45 - 18:00	Results show-and-tell
 * 18:30         Bus back to Leiden
 
