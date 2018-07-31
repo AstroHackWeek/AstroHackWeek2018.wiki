@@ -60,6 +60,7 @@ Doors open daily at **9:00am** sharp. Coffee and cookies will be available each 
 ## Friday August 10 2018
 
 * 09:00 - 09:15	Hack pitches/call for help
+* 09:15 - 10:00 Breakout on Tensorflow 
 * 09:15 - 12:30	Open hacking (coffee break at 10:30)
 * 12:30 - 13:45	Lunch
 * 13:45 - 15:00	Open hacking
