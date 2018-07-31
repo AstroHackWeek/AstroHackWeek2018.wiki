@@ -12,7 +12,7 @@ Doors open daily at **9:00am** sharp. Coffee and cookies will be available each 
 * 09:00 - 10:00 	Registration and Coffee
 * 10:00 - 10:15	Welcome by the Lorentz Center
 * 10:15 - 11:00	Welcome by the organizers, Community Building
-* 11:30 - 12:30	Tutorial: Data Vizualization
+* 11:00 - 12:30	Tutorial: Data Vizualization
 * 12:30 - 13:45	Lunch
 * 13:45 - 14:30	Hack pitches and team building activities
 * 14:30 - 17:00	Open hacking (with coffee break at 15:30)
@@ -63,5 +63,4 @@ Doors open daily at **9:00am** sharp. Coffee and cookies will be available each 
 * 09:15 - 12:30	Open hacking (coffee break at 10:30)
 * 12:30 - 13:45	Lunch
 * 13:45 - 15:00	Open hacking
-* 15:00 - 15:30	Coffee
-* 15:30 - 17:00	Final show-and-tell of results
+* 15:00 - 16:00	Final show-and-tell of results
