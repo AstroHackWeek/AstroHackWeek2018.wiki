@@ -26,3 +26,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Brigitta Sipőcz  [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/bsipocz/) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/astrobrigi/)
 * [Norhasliza Yusof](https://umexpert.um.edu.my/norhaslizay) (University of Malaya) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/lizayusof/)
 * [Amruta Jaodand](http://www.astron.nl/~jaodand/) (Astron/ University of Amsterdam) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/amrutajaodand) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/amrutajaodand)
+* Marie Lemoine-Busserolle 
