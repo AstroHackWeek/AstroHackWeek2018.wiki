@@ -5,7 +5,7 @@ Your one stop shop for all your hacking needs.
 * Who are you going to hack with? Here's [the list of your fellow hackers](Participants)
 * What are you going to work on?
   * Here's [the list of hack ideas](https://docs.google.com/document/d/1_KmWcCgU_mu0erxJp2GZ5N8EQIzc9d0c_5xyGZZI2VA/edit?usp=sharing)
-  * Here's [the list of community hack ideas for Wednesday afternoon](https://docs.google.com/document/d/1aJR1zyrKcM77v-5JyWiP29RF4ESwVUJPwx1ih31abfM/edit?usp=sharing)
+  * Here's [the list of community hack ideas for Thursday afternoon](https://docs.google.com/document/d/1aJR1zyrKcM77v-5JyWiP29RF4ESwVUJPwx1ih31abfM/edit?usp=sharing)
 * New to hacking? [Read this](The-Hacker's-Guide-to-Hacking)
 
 ## Schedule
