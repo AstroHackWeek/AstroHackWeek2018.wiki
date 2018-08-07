@@ -12,7 +12,7 @@ Your one stop shop for all your hacking needs.
 
 * Hacking begins every day after lunch at **1:30pm**. Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
 
-* Regroup at **5:30pm** for the day's **wrap-up**: volunteer to present what you've built, if you want, 1 minute each. Your products will need URLs: your notes on the google docs will enable this, at minimum.
+* Regroup at **5:30pm** for the day's **wrap-up**: volunteer to present what you've built, if you want, 1 minute each. Make yourself a slide on the [shared Google Slides presentation](https://docs.google.com/presentation/d/1PlTD-PdpWMctBMnmXrf4GUQjuVZgGCPa8ShUFCTkI2Y/edit?usp=sharing). Your products will need URLs.
 
 * Do not be afraid to hack long into the night: it's expensive to travel to Leiden, so make sure you get your money's worth. This isn't required, of course, and participants who want to hack into the evening will need to find their own venues.
 
