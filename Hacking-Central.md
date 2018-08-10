@@ -18,7 +18,7 @@ Your one stop shop for all your hacking needs.
 
 * **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard, though a few will be planned ahead of time. Let Daniela know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
 
-* In the final wrap-up on Friday, *everyone presents*. This means you will need to create one slide in a [shared Google Slides presentation](https://docs.google.com/presentation/d/1PlTD-PdpWMctBMnmXrf4GUQjuVZgGCPa8ShUFCTkI2Y/edit?usp=sharing) summarizing what you've accomplished and/or learned during the week. Note that Friday's wrap-up is a **celebration** :-)
+* In the final wrap-up on Friday, *everyone presents*. This means you will need to create one slide in a [shared Google Slides presentation](https://docs.google.com/presentation/d/1jRD2EaGwK1-7mQeKObP_FQE-UkRzhdphC0izL5llsm0/edit?usp=sharing) summarizing what you've accomplished and/or learned during the week. Note that Friday's wrap-up is a **celebration** :-)
 
 ## Resources
 
