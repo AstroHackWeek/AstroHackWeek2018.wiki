@@ -24,6 +24,22 @@ Add yours below, please!
 
 * When discussing, pitch your explanation at the least experienced hacker in the group, and you'll end up better understanding what you're trying to do
 
+# Advice for New Hackers, from a New Hacker
+
+What do I wish I knew?
+* Where machine learning/Bayesian inference is used in my field
+* What can I do with my data to try out stuff
+* What tools are out there and how to use (some of) them
+
+What do I think makes a good hack for Astro Hack Week?
+* A clear problem: I have data and I want to do **this**
+* A set of milestones: I might not be able to get everything done but if I can make **this step** towards the end goal I’ll be happy :)
+* How useful is this hack: My hack will let me and others do really cool science really quickly vs my hack helped me make 1 plot for my paper/thesis/blog (both are important but it’s about getting the most out of the week)
+* Who can help me: Astrohack week is full of really clever people who are know lots of really cool things. Think about what you can learn from them/what kind of help you’ll need for your hack
+
+What if I don’t have a hack/my hack doesn’t work?
+* Even if your hack backfires, there’s plenty of people with great ideas. Ask if other hack teams need your help/mind if you join and learn about what they’re doing and how to do it
+
 
 # Questions
 
