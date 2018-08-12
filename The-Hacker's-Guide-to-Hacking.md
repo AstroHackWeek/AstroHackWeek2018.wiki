@@ -45,5 +45,5 @@ What if I don’t have a hack/my hack doesn’t work?
 
 Write yours here, hopefully someone else will answer, and/or write a new tip!
 
-* ...
+* What is not a Hack? Can you give some examples that clarify what might be not so proper for a Hack Week?
 * ...
